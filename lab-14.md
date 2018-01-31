@@ -1,3 +1,62 @@
+## lab 14
+
+today we will 
+
+* make sure we have both mongo and mysql running on our vs
+* set up access to a database for both apis
+* test that we can show twits, and add them
+* create a mock twitter app which uses the full range of CRUD operations
+
+_note that because of the redirect issue, flask code on the virtual servers will currently need to use my hack ('vs\_url\_for') rather than url\_for_
+
+
+# mongo setup
+
+## is mongo installed?
+
+check if you have mongo installed
+
+	mongo --version
+
+if not, follow sorrel's instructions from lab 5:
+http://gitlab.doc.gold.ac.uk/data-networks-web/lab-exercises/wikis/web-server
+
+if mongo is installed, check that it is running
+
+	sudo systemctl status mongodb
+
+restore the mongo dump from the repo:
+
+	mongorestore
+
+you can invoke the mongo shell by typing
+
+	mongo
+
+check the mywits db
+
+	show dbs
+	use mytwits
+	db.twits.find()
+
+here's a good crib sheet of mongo commands 
+https://docs.mongodb.com/manual/reference/mongo-shell/#command-helpers
+
+note - 
+
+i created the dummy data in the mongo shell with commands of the form;
+
+	db.twits.insert({'username':'dan1', 'twit':'i am not a bot', 'created_at': ISODate() })
+
+
+
+http://gitlab.doc.gold.ac.uk/data-networks-web/lab-exercises/wikis/database-apis
+
+
+# mysql setup
+
+## is mysql installed?
+
 if you chose the (default) webserver option when you created your virtual server, you will already have mysql installed. 
 
 if you chose the minimal option when you created your virtual server, you will have mysql if you installed it last term. 
@@ -164,3 +223,4 @@ _in the lab-14 repo, the code for this is mytwits\_mysql_4.py_
 * add methods, views, and if necessary templates, to edit and delete the tweets
 
 ## that's all folks!
+
