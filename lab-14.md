@@ -133,8 +133,6 @@ you also need the pymysql package as yout python api for mysql:
 	pip3 install --user pymysql
 
 
-## to install mysql
-
 
 
 
@@ -223,4 +221,3 @@ _in the lab-14 repo, the code for this is mytwits\_mysql_4.py_
 * add methods, views, and if necessary templates, to edit and delete the tweets
 
 ## that's all folks!
-
