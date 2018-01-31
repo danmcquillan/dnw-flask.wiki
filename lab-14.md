@@ -9,6 +9,13 @@ today we will
 
 _note that because of the redirect issue, flask code on the virtual servers will currently need to use my hack ('vs\_url\_for') rather than url\_for_
 
+# first: clone the lab-14 repo
+
+you will need the /dump and dump.sql files from http://gitlab.doc.gold.ac.uk/data-networks-web/lab-exercises/tree/master/lab-14
+
+so when you're in the lab repo, do 'git pull origin master'
+
+
 
 # mongo setup
 
