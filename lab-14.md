@@ -123,8 +123,12 @@ if you installed mysql yourself,
 
 & use your password.
 
+note that each of the following lines is a single mysql shell command: 
+
 	CREATE USER 'mytwits_user'@'localhost' IDENTIFIED BY 'mytwits_password';
+
 	GRANT ALL PRIVILEGES ON mytwits.* TO 'mytwits_user'@'localhost';
+
 	FLUSH PRIVILEGES;
 
 to check privileges:
