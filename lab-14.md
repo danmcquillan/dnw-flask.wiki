@@ -42,13 +42,7 @@ check the mywits db
 here's a good crib sheet of mongo commands 
 https://docs.mongodb.com/manual/reference/mongo-shell/#command-helpers
 
-note - 
-
-i created the dummy data in the mongo shell with commands of the form;
-
-	db.twits.insert({'username':'dan1', 'twit':'i am not a bot', 'created_at': ISODate() })
-
-
+to use mongo with flask you will also need to install pymongo, so you can use python with the database api. installing pymongo is also covered in last terms lab slides.
 
 http://gitlab.doc.gold.ac.uk/data-networks-web/lab-exercises/wikis/database-apis
 
@@ -70,6 +64,10 @@ WARNING: do this *only* if you do not already have mysql installed.
 
 https://www.linode.com/docs/databases/mysql/install-mysql-on-ubuntu-14-04/
 
+i recommend you install mysql version 5.7, so the command would be 
+
+     sudo apt-get install mysql-server-5.7
+
 ## create a mytwits database
 
 you need to login to your mysql console. 
@@ -90,6 +88,8 @@ now load the sql provided in the repo:
 
 	use mytwits
 	source dump.sql;
+
+note: this will only work if you are in the lab-14 folder of the repo or if you have copied these files to your own repo
 
 to check the data has been imported:
 
